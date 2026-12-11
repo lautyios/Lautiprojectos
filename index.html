@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta de Pizza</title>
+  <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <img class="logo" src="./imagenes/logo.svg" alt="no se encontro la imagen">
+    <h1>Pizza Casera</h1>
+    <div class="redes-caja">
+      <a href="contactos.html"><img class="icono-red" src="./imagenes/whatsapp.svg" alt="no se encontro la imagen"></a>
+      <a href="contactos.html"><img class="icono-red" src="./imagenes/instagram.svg" alt="no se encontro la imagen"></a>
+      <a href="contactos.html"><img class="icono-red" src="./imagenes/facebook.svg" alt="no se encontro la imagen"></a>
+    </div>
+  </header>
+
+  <nav class="barra-nav">
+    <a target="_blank" href="https://www.giallozafferano.com/"><button class="btn-pizza" type="button">Pizza Margarita</button></a>
+    <a target="_blank" href="https://www.pizzanapoletana.org/"><button class="btn-pizza" type="button">Pizza Napolitana</button></a>
+    <a target="_blank" href="https://www.lacucinaitaliana.com/"><button class="btn-pizza" type="button">Fugazza</button></a>
+    <a target="_blank" href="https://www.giallozafferano.com/"><button class="btn-pizza" type="button">Cuatro Quesos</button></a>
+    <a href="contactos.html"><button class="btn-pizza" type="button">Contactos</button></a>
+  </nav>
+
+  <div class="botones-extra">
+    <button class="btn-accion" onclick="infoSitio()" type="button">Info del sitio</button>
+    <button class="btn-accion" onclick="fondoOscuro()" type="button">Fondo oscuro</button>
+    <button class="btn-accion" onclick="origenPizza()" type="button">Origen de la pizza</button>
+  </div>
+
+  <p id="caja-origen" class="texto-origen oculto">La pizza nació en Nápoles, Italia, como pan plano y con la llegada del tomate se volvió un clásico mundial.</p>
+
+  <!-- Cards primero, arriba de la receta y la media -->
+  <div class="fila-variedades">
+    <div class="tarjeta-pizza">
+      <img src="./imagenes/pizza-1.jpg" alt="no se encontro la imagen">
+      <h3>Pizza Margarita</h3>
+      <p>Tomate, mozzarella y albahaca fresca.</p>
+      <a target="_blank" href="https://www.giallozafferano.com/">Ver receta</a>
+    </div>
+
+    <div class="tarjeta-pizza">
+      <img src="./imagenes/pizza-2.jpg" alt="no se encontro la imagen">
+      <h3>Pizza Napolitana</h3>
+      <p>Salsa de tomate, queso, ajo y orégano.</p>
+      <a target="_blank" href="https://www.pizzanapoletana.org/">Ver receta</a>
+    </div>
+
+    <div class="tarjeta-pizza">
+      <img src="./imagenes/pizza-3.jpg" alt="no se encontro la imagen">
+      <h3>Fugazza y Rellena</h3>
+      <p>Masa bien cargada con queso y cebolla.</p>
+      <a target="_blank" href="https://www.lacucinaitaliana.com/">Ver receta</a>
+    </div>
+
+    <div class="tarjeta-pizza">
+      <img src="./imagenes/pizza-4.jpg" alt="no se encontro la imagen">
+      <h3>Pizza Especial</h3>
+      <p>Variedad clásica con buen queso y aceitunas.</p>
+      <a target="_blank" href="https://www.giallozafferano.com/">Ver receta</a>
+    </div>
+  </div>
+
+  <!-- Fila media: foto y video lado a lado -->
+  <div class="bloque-media">
+    <div class="panel-media">
+      <img class="foto-pizza" src="./imagenes/pizza-1.jpg" alt="no se encontro la imagen">
+    </div>
+    <div class="panel-media">
+      <iframe class="video-pizza" src="https://www.youtube.com/embed/sv3TXMSv6Lw" title="Video de pizza" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- Fila receta: ingredientes y preparacion lado a lado -->
+  <div class="bloque-receta">
+    <div class="panel-receta">
+      <h2 class="titulo-ing">Ingredientes</h2>
+      <ul id="lista-ing">
+        <li>500 g de harina</li>
+        <li>325 ml de agua tibia</li>
+        <li>10 g de sal</li>
+        <li>3 g de levadura seca</li>
+        <li>2 cucharadas de aceite</li>
+        <li>300 g de salsa de tomate</li>
+        <li>350 g de mozzarella</li>
+        <li>Orégano y albahaca a gusto</li>
+      </ul>
+    </div>
+
+    <div class="panel-receta">
+      <h2 class="titulo-prep">Preparación</h2>
+      <ol id="lista-prep">
+        <li>Disolver la levadura en el agua tibia y esperar unos minutos.</li>
+        <li>Poner la harina con la sal en un bowl y mezclar.</li>
+        <li>Sumar el agua con levadura y el aceite.</li>
+        <li>Amasar unos 10 minutos hasta que quede suave.</li>
+        <li>Tapar y dejar leudar hasta que doble su tamaño.</li>
+        <li>Separar en bollos y dejar descansar 20 minutos.</li>
+        <li>Estirar la masa sobre la mesada con un poco de harina.</li>
+        <li>Poner la salsa de tomate por encima.</li>
+        <li>Agregar la mozzarella y condimentos a gusto.</li>
+        <li>Llevar a horno fuerte hasta que haga piso y se derrita el queso.</li>
+      </ol>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <iframe class="mapa" src="https://www.google.com/maps?q=N%C3%A1poles%2C%20Italia&output=embed" loading="lazy"></iframe>
+    <a target="_blank" href="https://www.lacucinaitaliana.com/">Más recetas</a>
+    <button class="btn-accion" onclick="autorPagina()" type="button">Creador</button>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
